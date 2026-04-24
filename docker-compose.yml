@@ -1,0 +1,12 @@
+services:
+  dl-dev:
+    build: .
+    image: exploring_autoencoders
+    runtime: nvidia
+    volumes:
+      - .:/workspace
+      - ~/.ssh:/home/devuser/.ssh
+    ports:
+      - "8889:8888"
+    stdin_open: true
+    tty: true
