@@ -1,0 +1,4 @@
+name : vanilla_ae
+encoder : 
+        channels : [32, 64, 128]
+        latent_dim : 64
